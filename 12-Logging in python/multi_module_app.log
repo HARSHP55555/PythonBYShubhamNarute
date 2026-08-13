@@ -1,0 +1,16 @@
+2025-08-29 22:16:44,903 - __main__ - INFO - Main module started
+2025-08-29 22:16:44,903 - module_a - INFO - Module A function started
+2025-08-29 22:16:44,903 - module_a - DEBUG - This is a debug message from Module A
+2025-08-29 22:16:44,904 - module_a - INFO - Module A function finished
+2025-08-29 22:16:44,904 - module_b - INFO - Module B function started
+2025-08-29 22:16:44,904 - module_b - DEBUG - This is a debug message from Module B
+2025-08-29 22:16:44,904 - module_b - INFO - Module B function finished
+2025-08-29 22:16:44,904 - __main__ - INFO - Main module finished
+2025-09-02 11:21:22,885 - __main__ - INFO - Main module started
+2025-09-02 11:21:22,885 - module_a - INFO - Module A function started
+2025-09-02 11:21:22,886 - module_a - DEBUG - This is a debug message from Module A
+2025-09-02 11:21:22,886 - module_a - INFO - Module A function finished
+2025-09-02 11:21:22,886 - module_b - INFO - Module B function started
+2025-09-02 11:21:22,886 - module_b - DEBUG - This is a debug message from Module B
+2025-09-02 11:21:22,886 - module_b - INFO - Module B function finished
+2025-09-02 11:21:22,886 - __main__ - INFO - Main module finished

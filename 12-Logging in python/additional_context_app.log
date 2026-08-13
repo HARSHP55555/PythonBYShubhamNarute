@@ -1,0 +1,50 @@
+2025-08-22 18:31:38,596 - additional_context_logger - DEBUG - This is a debug message - test_func - 14 - UserID: user123 - SessionID: session456
+2025-08-22 18:31:38,596 - additional_context_logger - INFO - This is an info message - test_func - 15 - UserID: user123 - SessionID: session456
+2025-08-22 18:31:38,596 - additional_context_logger - WARNING - This is a warning message - test_func - 16 - UserID: user123 - SessionID: session456
+2025-08-22 18:31:38,596 - additional_context_logger - ERROR - This is an error message - test_func - 17 - UserID: user123 - SessionID: session456
+2025-08-22 18:31:38,596 - additional_context_logger - CRITICAL - This is a critical message - test_func - 18 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:10,107-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:38:10,107-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:38:52,628 - additional_context_logger - DEBUG - This is a debug message - test_func - 14 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - DEBUG - This is a debug message - test_func - 14 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - INFO - This is an info message - test_func - 15 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - INFO - This is an info message - test_func - 15 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - WARNING - This is a warning message - test_func - 16 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - WARNING - This is a warning message - test_func - 16 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - ERROR - This is an error message - test_func - 17 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - ERROR - This is an error message - test_func - 17 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - CRITICAL - This is a critical message - test_func - 18 - UserID: user123 - SessionID: session456
+2025-08-22 18:38:52,628 - additional_context_logger - CRITICAL - This is a critical message - test_func - 18 - UserID: user123 - SessionID: session456
+2025-08-22 18:44:42,468-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,468-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,468-context_logger-DEBUG-test_func-14-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,468 -  context_logger - DEBUG - test_func - 14 - UserID: user123 - SessionId: session456
+2025-08-22 18:44:42,469-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-INFO-test_func-15-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469 -  context_logger - INFO - test_func - 15 - UserID: user123 - SessionId: session456
+2025-08-22 18:44:42,469-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-WARNING-test_func-16-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469 -  context_logger - WARNING - test_func - 16 - UserID: user123 - SessionId: session456
+2025-08-22 18:44:42,469-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-ERROR-test_func-17-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469 -  context_logger - ERROR - test_func - 17 - UserID: user123 - SessionId: session456
+2025-08-22 18:44:42,469-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469-context_logger-CRITICAL-test_func-18-UserID:user123-SessionId:session456
+2025-08-22 18:44:42,469 -  context_logger - CRITICAL - test_func - 18 - UserID: user123 - SessionId: session456

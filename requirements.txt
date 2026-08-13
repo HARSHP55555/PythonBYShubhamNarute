@@ -1,0 +1,9 @@
+ipykernel
+numpy
+requests
+pandas
+matplotlib
+seaborn
+bs4
+flask
+streamlit

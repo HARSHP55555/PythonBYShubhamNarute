@@ -1,0 +1,30 @@
+2025-08-22 18:26:54,929-context_logger-DEBUG-test_func-12
+2025-08-22 18:26:54,929-context_logger-INFO-test_func-13
+2025-08-22 18:26:54,929-context_logger-WARNING-test_func-14
+2025-08-22 18:26:54,929-context_logger-ERROR-test_func-15
+2025-08-22 18:26:54,929-context_logger-CRITICAL-test_func-16
+2025-08-22 18:31:18,920-context_logger-DEBUG-test_func-12
+2025-08-22 18:31:18,937-context_logger-INFO-test_func-13
+2025-08-22 18:31:18,939-context_logger-WARNING-test_func-14
+2025-08-22 18:31:18,940-context_logger-ERROR-test_func-15
+2025-08-22 18:31:18,942-context_logger-CRITICAL-test_func-16
+2025-08-22 18:31:32,068 - context_logger - DEBUG - This is a debug message - test_func - 12
+2025-08-22 18:31:32,068 - context_logger - INFO - This is an info message - test_func - 13
+2025-08-22 18:31:32,072 - context_logger - WARNING - This is a warning message - test_func - 14
+2025-08-22 18:31:32,072 - context_logger - ERROR - This is an error message - test_func - 15
+2025-08-22 18:31:32,072 - context_logger - CRITICAL - This is a critical message - test_func - 16
+2025-08-22 18:32:38,395-context_logger-DEBUG-test_func-12
+2025-08-22 18:32:38,400-context_logger-INFO-test_func-13
+2025-08-22 18:32:38,402-context_logger-WARNING-test_func-14
+2025-08-22 18:32:38,406-context_logger-ERROR-test_func-15
+2025-08-22 18:32:38,410-context_logger-CRITICAL-test_func-16
+2025-08-22 18:38:10,107-context_logger-DEBUG-test_func-14
+2025-08-22 18:38:10,107-context_logger-INFO-test_func-15
+2025-08-22 18:38:10,107-context_logger-WARNING-test_func-16
+2025-08-22 18:38:10,107-context_logger-ERROR-test_func-17
+2025-08-22 18:38:10,107-context_logger-CRITICAL-test_func-18
+2025-08-22 18:44:42,468-context_logger-DEBUG-test_func-14
+2025-08-22 18:44:42,469-context_logger-INFO-test_func-15
+2025-08-22 18:44:42,469-context_logger-WARNING-test_func-16
+2025-08-22 18:44:42,469-context_logger-ERROR-test_func-17
+2025-08-22 18:44:42,469-context_logger-CRITICAL-test_func-18
